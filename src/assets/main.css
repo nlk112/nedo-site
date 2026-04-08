@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* Убираем скролл, если страница короче окна */
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Стили для ссылок */
+a {
+  text-decoration: inherit;
+  color: inherit;
+}
+
+/* Сброс стандартных стилей для кнопок */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  outline: none;
+}
